@@ -1,0 +1,24 @@
+{
+  "name": "veida-gpt-image-2-6-pt",
+  "version": "1.0.0",
+  "description": "Zero-dependency Portuguese SDK, CLI, Agent Skill, and HTML5 Canvas studio for GPT Image 2.6 4K stills, looping GIFs, and Veida Streamable HTTP MCP.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "veida-gpt26-pt": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/sdk.test.mjs"
+  },
+  "keywords": [
+    "gpt-image-2-6",
+    "ai-image-generator",
+    "mcp",
+    "openapi",
+    "portuguese",
+    "gif-generator",
+    "veida-ai"
+  ],
+  "license": "MIT",
+  "homepage": "https://veida.ai/pt/image/gpt-image-2-6"
+}
